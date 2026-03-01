@@ -1,0 +1,13 @@
+﻿{
+  "name": "steam-friends-dashboard",
+  "version": "1.0.0",
+  "description": "Steam Friends Dashboard - Find game overlap and roast your friends",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^33.0.0",
+    "dotenv": "^16.4.0"
+  }
+}
